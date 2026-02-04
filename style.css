@@ -1,0 +1,94 @@
+
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #1f1f1f);
+}
+
+h2{
+    text-align: center;
+    font-size: 2.5em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    color: rgb(213, 206, 14);
+}
+
+#taskInput{
+    width: 30%;
+    margin-left: 33%;
+    padding: 8px 12px;
+    border-radius: 8px 0 0 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+#taskInput:focus{
+    border-color: rgb(19, 23, 23);
+}
+
+#addTask{
+    padding: 8px 18px;
+    font-size: 16px;
+    font-weight: bold;
+    font-style: sans-serif;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    transition: all 0.2s;
+}
+
+#addTask:hover{
+    background-color: rgb(189, 15, 15);
+    cursor: pointer;
+}
+
+#addTask:active{
+    background-color: #3010ce;
+    transform: scale(0.95);
+}
+
+.takList{
+
+    list-style-type: none;
+    padding: 0; 
+    margin-top: 50px;
+    width: 20%;
+    padding: 0;
+}
+
+#taskList li {
+    display: flex;
+    width: 40%;
+    background-color: rgb(83, 23, 203);
+    margin-left: 29%;
+    padding: 8px 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.1em;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+#taskList li:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.delete-btn {
+    background-color: #be082c;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.delete-btn:hover {
+    background-color: #d32f2f;
+}
